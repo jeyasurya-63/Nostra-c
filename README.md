@@ -6,7 +6,7 @@ This project replicates the layout and basic functionality of the Nostra website
 ---
 
 ## 🚀 Live Demo
-
+https://jeyasurya-63.github.io/Nostra-c/
 
 ---
 
